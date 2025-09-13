@@ -1,0 +1,92 @@
+body {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:       "wdth" 100;    
+      padding: 20px;
+    background-image: url(https://th.bing.com/th/id/R.64c0477093162fd3266ebd6060777de0?rik=73c%2fAPpk3kLBsA&riu=http%3a%2f%2fwww.aranhahomem.com%2fimages%2fpictures%2ffantastico-homem-aranha.jpg&ehk=%2bjS%2bA6ewvWbO3cJb5lcfAbo200ch1f%2fOP5Jp73vMEGo%3d&risl=&pid=ImgRaw&r=0);
+    background-repeat: no-repeat;
+   
+    display: flex;
+  
+    min-height: 100vh;
+    margin: 0;
+}
+
+.caixa {
+    display: flex;
+    flex-direction: column;
+  
+    width: 100%;
+}
+
+form {
+    background: rgba(255, 255, 255, 0.9); /* Fundo branco semi-transparente */
+    max-width: 350px;
+    width: 90%;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* sombra suave */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    backdrop-filter: blur(5px); /* Efeito vidro */
+}
+
+h2 {
+    
+    margin-bottom: 10px;
+    color: #ff0000;
+    font-size: 1.5rem;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 5px;
+    color: #333;
+}
+
+input[type="text"], 
+input[type="tel"], 
+input[type="email"], 
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #ff0000;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    background: #fff;
+}
+
+input:focus, 
+textarea:focus {
+    border-color: #0077b6;
+    outline: none;
+    box-shadow: 0 0 8px rgba(0, 195, 255, 0.6);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px;
+    background: linear-gradient(135deg, #00c3ff, #0077b6);
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #0077b6, #00c3ff);
+    transform: scale(1.05);
+}
+ 
